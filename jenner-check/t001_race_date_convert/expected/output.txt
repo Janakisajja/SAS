@@ -1,0 +1,9 @@
+
+  Obs                      race_name  distance_MPH   race_date
+-----  -----------------------------  ------------  ----------
+    1  Let's Sleigh Holiday 5k                 6.2  12/01/2019
+    2  River Run                              6.55  09/13/2019
+    3  Gladiator 5k                           5.85  11/29/2019
+    4  North Street Dash                       6.9  10/16/2019
+    5  Run Like a Girl Half Marathon           6.1  08/25/2019
+

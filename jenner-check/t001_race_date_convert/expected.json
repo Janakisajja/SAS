@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T12:09:51Z",
+  "_captured_run_id": "r_33685a2c8d3f438190375de2ebd14d03",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote race (5 rows, 3 columns).",
+    "NOTE: Wrote race_new (5 rows, 4 columns).",
+    "NOTE: Wrote race_new (5 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

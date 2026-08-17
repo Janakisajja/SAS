@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_race_date_convert",
+  "source_file": "convert.sas",
+  "source_blob_sha": "07195f58abd87decd0163711e2b3a306c49d4d99",
+  "source_commit": "96bca2fe982c49d77cd1f9e0a2f955e4620f6d2a",
+  "notes": "Character-to-numeric date conversion (input(race_date,date9.) then reformat with mmddyy10.) from convert.sas's first two DATA steps, run against lib.race. Replaced the external libname with an inline datalines sample matching the real race.sas7bdat schema (race_name, race_date, distance_MPH) recovered from the repo's own binary dataset, including 5 real race names/dates read out of it."
+}

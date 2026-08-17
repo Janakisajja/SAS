@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_nc_char_numeric",
+  "source_file": "convert.sas",
+  "source_blob_sha": "07195f58abd87decd0163711e2b3a306c49d4d99",
+  "source_commit": "96bca2fe982c49d77cd1f9e0a2f955e4620f6d2a",
+  "notes": "Numeric-to-character conversion (put(areacode,3.), put(county,z3.), catx into NC_tag) from convert.sas's third DATA step, run against lib.NC_data. Replaced the external libname with an inline datalines sample matching the real nc_data.sas7bdat schema (statecode, county, areacode -- zipcodedownload.com reference data) recovered from the repo's own binary dataset."
+}
